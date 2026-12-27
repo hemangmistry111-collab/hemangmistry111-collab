@@ -32,7 +32,7 @@ I’m testing a [mock test calculator](https://github.com/hemangmistry111-collab
 
 Plan a study session, tick off syllabus topics and see your study hours for the week.
 
-<sub><code>TypeScript</code> <code>Next.js</code> <code>Supabase</code></sub>
+<code>TypeScript</code> <code>Next.js</code> <code>Supabase</code>
 
 [Try the calculator preview ↗](https://gate-tracker-dq83884rt-hemangmistry111-collabs-projects.vercel.app/mock-score.html)
 
@@ -41,9 +41,9 @@ Plan a study session, tick off syllabus topics and see your study hours for the 
 
 ### [CPU Scheduler](https://github.com/hemangmistry111-collab/os-scheduler-simulator)
 
-Our OS class project. Run the same processes through seven algorithms and compare the Gantt charts and waiting times.
+Our OS class project. Compare waiting times and Gantt charts for seven scheduling algorithms.
 
-<sub><code>Python</code> <code>Tkinter</code></sub>
+<code>Python</code> <code>Tkinter</code>
 
 [Download the simulator ↗](https://github.com/hemangmistry111-collab/os-scheduler-simulator/releases)
 
